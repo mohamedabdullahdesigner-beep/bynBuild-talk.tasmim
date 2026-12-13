@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101014"><title>المصمم محمدعبدالله AI</title>
+<link rel="manifest" href="manifest.json">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><div class="logo">MA<span>✦</span></div><div><b>المصمم محمدعبدالله</b><small>منصة التصميم الذكي</small></div></div>
+  <button class="menu" id="menuBtn" aria-label="القائمة">☰</button>
+  <nav id="nav"><a href="#home">الرئيسية</a><a href="#services">الخدمات</a><a href="#studio">استوديو AI</a><a href="#orders">طلباتي</a></nav>
+  <button class="gold-btn" onclick="document.querySelector('#request').scrollIntoView({behavior:'smooth'})">اطلب تصميمك</button>
+</header>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy"><span class="eyebrow">✦ إبداع • تقنية • احتراف</span>
+    <h1>حوّل فكرتك إلى<br><em>تصميم يلفت الأنظار</em></h1>
+    <p>منصة المصمم محمدعبدالله للإعلانات والتصاميم. اطلب تصميمك بسهولة، وتابع تنفيذه من مكان واحد.</p>
+    <div class="actions"><a class="gold-btn" href="#request">ابدأ طلبك الآن</a><a class="outline-btn" href="#studio">جرّب استوديو AI</a></div>
+    <div class="stats"><div><b>24/7</b><small>استقبال الطلبات</small></div><div><b>AI</b><small>أدوات ذكية</small></div><div><b>100%</b><small>اهتمام بالتفاصيل</small></div></div>
+  </div>
+  <div class="hero-art"><div class="orb">✦</div><div class="glass-card"><span>AI DESIGN STUDIO</span><div class="art-lines"></div><b>فكرتك تستحق التميّز</b><small>MOHAMMAD ABDULLAH</small></div><div class="floating f1">✧ إبداع بلا حدود</div><div class="floating f2">✦ تصميم احترافي</div></div>
+</section>
+
+<section class="section" id="services"><div class="section-head"><span class="eyebrow">خدماتنا</span><h2>كل أفكارك… في مكان واحد</h2><p>اختر الخدمة المناسبة وابدأ بتجهيز طلبك.</p></div>
+<div class="service-grid">
+  <button class="service" data-service="تصميم الشعارات"><span>◈</span><b>تصميم الشعارات</b><small>شعار وهوية بصرية</small></button>
+  <button class="service" data-service="إعلانات السوشيال ميديا"><span>▧</span><b>إعلانات السوشيال</b><small>منشورات وحملات إعلانية</small></button>
+  <button class="service" data-service="تصميم الفيديوهات"><span>▶</span><b>الفيديو والمونتاج</b><small>إعلانات ومقاطع إبداعية</small></button>
+  <button class="service" data-service="دعوات الزفاف والتهاني"><span>♡</span><b>دعوات وتهاني</b><small>مناسبات بتصاميم مميزة</small></button>
+  <button class="service" data-service="تصميم المنتجات والمشاريع"><span>◇</span><b>المنتجات والمشاريع</b><small>إبراز مشروعك ومنتجاتك</small></button>
+  <button class="service" data-service="خدمة تصميم أخرى"><span>✦</span><b>خدمة أخرى</b><small>صف فكرتك وسنساعدك</small></button>
+</div></section>
+
+<section class="section studio" id="studio"><div class="section-head"><span class="eyebrow">AI CREATIVE STUDIO</span><h2>استوديو الذكاء الاصطناعي</h2><p>اكتب وصف فكرتك وحدد النمط. هذه النسخة واجهة تجريبية، وتحتاج ربط خدمة توليد صور لتفعيل الإنشاء الحقيقي.</p></div>
+<div class="studio-box"><div class="field"><label for="prompt">وصف التصميم</label><textarea id="prompt" placeholder="مثال: إعلان فاخر لمتجر هواتف، خلفية بيضاء ولمسات ذهبية..."></textarea></div>
+<div class="two"><div class="field"><label for="style">النمط</label><select id="style"><option>احترافي فاخر</option><option>كرتوني جرافيكي</option><option>واقعي</option><option>ثلاثي الأبعاد</option><option>بسيط وعصري</option></select></div><div class="field"><label for="size">المقاس</label><select id="size"><option>مربع 1:1</option><option>عمودي 4:5</option><option>قصة 9:16</option><option>أفقي 16:9</option></select></div></div>
+<button class="gold-btn full" id="generateBtn">✦ تجهيز وصف التصميم</button><p class="hint" id="studioResult">سيظهر هنا وصف منسق يمكنك إرساله مع طلبك.</p></div></section>
+
+<section class="section request-section" id="request"><div class="section-head"><span class="eyebrow">ابدأ مشروعك</span><h2>أرسل طلب تصميم جديد</h2><p>املأ التفاصيل وسنستلم طلبك عبر واتساب.</p></div>
+<form class="request-form" id="requestForm">
+<div class="two"><div class="field"><label>الاسم</label><input id="customer" required placeholder="اسمك الكريم"></div><div class="field"><label>رقم التواصل</label><input id="phone" placeholder="رقم واتساب"></div></div>
+<div class="field"><label>نوع الخدمة</label><select id="serviceSelect"><option>تصميم الشعارات</option><option>إعلانات السوشيال ميديا</option><option>تصميم الفيديوهات</option><option>دعوات الزفاف والتهاني</option><option>تصميم المنتجات والمشاريع</option><option>خدمة تصميم أخرى</option></select></div>
+<div class="field"><label>تفاصيل الطلب</label><textarea id="details" required placeholder="اكتب النصوص المطلوبة، الألوان، المقاس، وأي تفاصيل مهمة..."></textarea></div>
+<div class="two"><div class="field"><label>الميزانية (اختياري)</label><input id="budget" placeholder="مثال: 5000 ريال"></div><div class="field"><label>موعد التسليم المطلوب</label><select id="deadline"><option>حسب الاتفاق</option><option>مستعجل</option><option>خلال يومين</option><option>خلال أسبوع</option></select></div></div>
+<button class="gold-btn full" type="submit">إرسال الطلب عبر واتساب</button><small class="hint">لن يتم إرسال أي شيء قبل ضغطك على زر الإرسال.</small>
+</form></section>
+
+<section class="section orders" id="orders"><div class="section-head"><span class="eyebrow">متابعة الطلبات</span><h2>رحلة طلبك</h2></div><div class="steps"><div><i>1</i><b>استلام الطلب</b><small>مراجعة التفاصيل</small></div><div><i>2</i><b>تأكيد السعر</b><small>الاتفاق على التكلفة</small></div><div><i>3</i><b>مرحلة التنفيذ</b><small>العمل على التصميم</small></div><div><i>4</i><b>التسليم</b><small>استلام العمل النهائي</small></div></div></section>
+</main>
+<footer><div class="brand"><div class="logo">MA<span>✦</span></div><div><b>المصمم محمدعبدالله</b><small>نصنع الإبداع… ونحوّل أفكاركم إلى تصاميم تلفت الأنظار</small></div></div><p>© 2026 المصمم محمدعبدالله — جميع الحقوق محفوظة</p></footer>
+<script src="app.js"></script>
+</body></html>
